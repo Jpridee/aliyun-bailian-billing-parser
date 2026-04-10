@@ -1,0 +1,24 @@
+# 编译产物
+bill-parser
+bill-parser.exe
+*.exe
+
+# 数据文件
+*.csv
+!sample.csv
+bill_data.json
+账单汇总_*.txt
+
+# 人员映射（包含真实信息）
+人员.txt
+staff.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
